@@ -1,0 +1,142 @@
+/* Importa tipografías */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Montserrat:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #F0F5FF;  /* Fondo azul muy claro */
+  color: #222;           /* Texto gris oscuro */
+  line-height: 1.6;
+  padding-top: 80px;
+}
+
+/* HEADER FIXED */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #1E3A8A;  /* Azul oscuro */
+  border-bottom: 1px solid #3B82F6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 60px;
+  box-shadow: 0 2px 6px rgba(30,58,138,0.5);
+  z-index: 1000;
+}
+
+header h1 {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: #F0F5FF; /* Texto blanco-azulado */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #CFE0FF; /* Azul claro */
+  font-weight: 600;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #3B82F6; /* Azul brillante */
+  color: #F0F5FF;
+}
+
+/* MAIN CONTENIDO */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px 80px 20px;
+  background: #fff; /* Blanco para que contraste */
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(30,58,138,0.1);
+}
+
+/* TÍTULOS */
+h2 {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #1E3A8A; /* Azul oscuro para títulos */
+}
+
+h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 22px;
+  margin-top: 30px;
+  margin-bottom: 12px;
+  color: #2851A3; /* Azul medio */
+}
+
+p, ul {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  color: #444; /* Gris medio para texto */
+  margin-bottom: 15px;
+}
+
+ul {
+  list-style: disc inside;
+  margin-left: 20px;
+}
+
+/* Galería Filosofía */
+.philosophy-images {
+  margin-bottom: 30px;
+}
+
+.img-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.img-grid img {
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(30,58,138,0.15);
+  transition: transform 0.25s ease;
+}
+
+.img-grid img:hover {
+  transform: scale(1.04);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  header {
+    padding: 0 20px;
+  }
+  main {
+    padding: 30px 15px 60px 15px;
+  }
+  .img-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  .img-grid img {
+    width: 90%;
+  }
+}
